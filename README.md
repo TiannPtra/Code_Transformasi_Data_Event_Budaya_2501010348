@@ -8,8 +8,8 @@ Notebook ini mengubah data tiket event budaya Bali yang sudah bersih (*interim*)
 
 - **Sub-CPMK:** SubCPMK-243-06-17-03 — mentransformasi data (normalisasi kategori, parsing tanggal, text normalization, derived feature)
 
- **Penulis:** _Kristian Putra Santosa_
- **NIM:** _2501010348
+ **Penulis:** Kristian Putra Santosa
+ **NIM:** 2501010348
 
 ---
 
