@@ -1,0 +1,30 @@
+{
+  "jenis_tiket": {
+    "mapping": {
+      "Reguler": "Reguler",
+      "reguler": "Reguler",
+      "REGULER": "Reguler",
+      "VIP": "VIP",
+      "vip": "VIP",
+      "Pelajar": "Pelajar",
+      "pelajar": "Pelajar",
+      "Student": "Pelajar"
+    },
+    "pra_proses": "str.strip() sebelum map",
+    "nilai_tidak_dikenal": "Tidak Diketahui",
+    "asumsi": "'Student' dianggap padanan 'Pelajar' (komentar pengunjung menyebut 'harga tiket pelajar')"
+  },
+  "asal_pengunjung": {
+    "mapping": {
+      "Domestik": "Domestik",
+      "domestik": "Domestik",
+      "lokal": "Domestik",
+      "Mancanegara": "Mancanegara",
+      "WNA": "Mancanegara",
+      "Turis Asing": "Mancanegara"
+    },
+    "pra_proses": "str.strip() sebelum map",
+    "nilai_tidak_dikenal": "Tidak Diketahui",
+    "asumsi": "'lokal' dianggap Domestik; 'WNA' dan 'Turis Asing' dianggap Mancanegara"
+  }
+}

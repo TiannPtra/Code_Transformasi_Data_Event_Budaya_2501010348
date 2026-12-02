@@ -1,0 +1,151 @@
+id_tiket,tanggal_event,nama_event,kabupaten,jenis_tiket,asal_pengunjung,jumlah_tiket,harga_satuan,durasi_menit,komentar
+TK1000,2026-08-01,Festival Seni Badung,Badung,VIP,Turis Asing,8,75000,229,Harga tiket pelajar sangat membantu.
+TK1001,2026-04-02,Festival Layang-Layang,Denpasar,REGULER,domestik ,2,250000,176,Sound system kurang jelas :(
+TK1002,05/03/2026,Ubud Writers Festival,Gianyar,vip ,WNA,2,75000,131,Pertunjukannya KEREN!!! wajib nonton lagi.
+TK1003,2026-06-24,Pesta Kesenian Bali,Denpasar,vip ,WNA,8,50000,229,Harga tiket pelajar sangat membantu.
+TK1004,2026-05-05,Pesta Kesenian Bali,Denpasar,Reguler,Turis Asing,2,250000,122,Sound system kurang jelas :(
+TK1005,24/05/2026,Festival Seni Badung,Badung,Student,Domestik,3,50000,235,Sound system kurang jelas :(
+TK1006,2026-03-15,Ubud Writers Festival,Gianyar,reguler,domestik ,7,75000,102,"Tempat duduk penuh, panas sekali..."
+TK1007,2026-05-06,Pesta Kesenian Bali,Denpasar,vip ,Mancanegara,2,150000,100,Sound system kurang jelas :(
+TK1008,2026-06-24,Pesta Kesenian Bali,Denpasar,REGULER,WNA,7,75000,170,Pertunjukannya KEREN!!! wajib nonton lagi.
+TK1009,2026-05-03,Ubud Writers Festival,Gianyar,Student,lokal,6,75000,227,"Tempat duduk penuh, panas sekali..."
+TK1010,2026-07-28,Festival Seni Badung,Badung,Pelajar,lokal,2,75000,60," antrean panjang, tapi tarian Legong memukau "
+TK1011,2026-07-21,Ubud Writers Festival,Gianyar,Reguler,lokal,1,50000,187,Sound system kurang jelas :(
+TK1012,2026-07-05,Pesta Kesenian Bali,Denpasar,Reguler,Domestik,2,150000,125,Sound system kurang jelas :(
+TK1013,2026-08-10,Festival Layang-Layang,Denpasar,reguler,Mancanegara,5,250000,215,"Tempat duduk penuh, panas sekali..."
+TK1014,2026-07-08,Pesta Kesenian Bali,Denpasar,pelajar,Mancanegara,8,250000,197,Pertunjukannya KEREN!!! wajib nonton lagi.
+TK1015,01/04/2026,Sanur Village Festival,Denpasar,pelajar,WNA,4,150000,77," antrean panjang, tapi tarian Legong memukau "
+TK1016,2026-08-02,Pesta Kesenian Bali,Denpasar,vip ,Turis Asing,2,150000,175," antrean panjang, tapi tarian Legong memukau "
+TK1017,2026-06-26,Pesta Kesenian Bali,Denpasar,vip ,WNA,1,50000,235,Sound system kurang jelas :(
+TK1018,18/03/2026,Ubud Writers Festival,Gianyar,Pelajar,Domestik,2,250000,73," antrean panjang, tapi tarian Legong memukau "
+TK1019,2026-04-23,Pesta Kesenian Bali,Denpasar,VIP,Domestik,4,50000,191,Harga tiket pelajar sangat membantu.
+TK1020,2026-03-30,Festival Seni Badung,Badung,vip ,WNA,4,150000,66,Pertunjukannya KEREN!!! wajib nonton lagi.
+TK1021,22/08/2026,Festival Layang-Layang,Denpasar,REGULER,lokal,3,250000,77,"Tempat duduk penuh, panas sekali..."
+TK1022,2026-07-10,Festival Seni Badung,Badung,VIP,Turis Asing,5,75000,95,"Tempat duduk penuh, panas sekali..."
+TK1023,13/08/2026,Sanur Village Festival,Denpasar,REGULER,Turis Asing,2,150000,150,Pertunjukannya KEREN!!! wajib nonton lagi.
+TK1024,2026-04-20,Sanur Village Festival,Denpasar,Pelajar,Turis Asing,3,250000,197,Harga tiket pelajar sangat membantu.
+TK1025,2026-06-23,Festival Layang-Layang,Denpasar,Pelajar,Mancanegara,8,250000,66,"Tempat duduk penuh, panas sekali..."
+TK1026,17/06/2026,Sanur Village Festival,Denpasar,Pelajar,WNA,5,50000,52," antrean panjang, tapi tarian Legong memukau "
+TK1027,2026-07-14,Sanur Village Festival,Denpasar,REGULER,Turis Asing,5,150000,186,Harga tiket pelajar sangat membantu.
+TK1028,2026-03-22,Sanur Village Festival,Denpasar,VIP,Mancanegara,5,75000,108,"Tempat duduk penuh, panas sekali..."
+TK1029,01/06/2026,Festival Seni Badung,Badung,VIP,Turis Asing,2,50000,161,"Tempat duduk penuh, panas sekali..."
+TK1030,2026-06-25,Ubud Writers Festival,Gianyar,vip ,lokal,5,250000,127,Sound system kurang jelas :(
+TK1031,2026-07-27,Festival Seni Badung,Badung,pelajar,lokal,7,50000,157,Harga tiket pelajar sangat membantu.
+TK1032,27/06/2026,Pesta Kesenian Bali,Denpasar,Reguler,Domestik,1,75000,109,Pertunjukannya KEREN!!! wajib nonton lagi.
+TK1033,2026-05-20,Pesta Kesenian Bali,Denpasar,Student,WNA,3,75000,210,Sound system kurang jelas :(
+TK1034,22/05/2026,Ubud Writers Festival,Gianyar,pelajar,domestik ,3,50000,67,Harga tiket pelajar sangat membantu.
+TK1035,2026-04-30,Festival Seni Badung,Badung,Student,Mancanegara,5,150000,195,Harga tiket pelajar sangat membantu.
+TK1036,29/03/2026,Ubud Writers Festival,Gianyar,REGULER,Mancanegara,8,150000,128," antrean panjang, tapi tarian Legong memukau "
+TK1037,2026-04-20,Festival Layang-Layang,Denpasar,VIP,Domestik,4,50000,62," antrean panjang, tapi tarian Legong memukau "
+TK1038,2026-03-27,Sanur Village Festival,Denpasar,vip ,Domestik,1,50000,220,Harga tiket pelajar sangat membantu.
+TK1039,10/04/2026,Festival Layang-Layang,Denpasar,reguler,Domestik,6,75000,193,Pertunjukannya KEREN!!! wajib nonton lagi.
+TK1040,01/08/2026,Pesta Kesenian Bali,Denpasar,REGULER,WNA,3,250000,75," antrean panjang, tapi tarian Legong memukau "
+TK1041,2026-06-03,Festival Layang-Layang,Denpasar,Reguler,Turis Asing,6,75000,150,Harga tiket pelajar sangat membantu.
+TK1042,2026-03-17,Pesta Kesenian Bali,Denpasar,Reguler,domestik ,2,75000,75,Harga tiket pelajar sangat membantu.
+TK1043,17/05/2026,Sanur Village Festival,Denpasar,VIP,domestik ,3,150000,81,"Tempat duduk penuh, panas sekali..."
+TK1044,18/04/2026,Festival Layang-Layang,Denpasar,REGULER,lokal,4,250000,102,Harga tiket pelajar sangat membantu.
+TK1045,28/06/2026,Festival Seni Badung,Badung,Reguler,WNA,7,50000,112,"Tempat duduk penuh, panas sekali..."
+TK1046,2026-07-28,Festival Seni Badung,Badung,pelajar,Turis Asing,5,150000,236," antrean panjang, tapi tarian Legong memukau "
+TK1047,2026-03-03,Ubud Writers Festival,Gianyar,Reguler,domestik ,5,250000,144,Sound system kurang jelas :(
+TK1048,2026-05-23,Festival Layang-Layang,Denpasar,reguler,domestik ,6,250000,126,Harga tiket pelajar sangat membantu.
+TK1049,2026-05-20,Sanur Village Festival,Denpasar,reguler,Mancanegara,5,75000,212,Harga tiket pelajar sangat membantu.
+TK1050,26/08/2026,Festival Layang-Layang,Denpasar,vip ,Domestik,8,250000,52," antrean panjang, tapi tarian Legong memukau "
+TK1051,2026-05-05,Festival Seni Badung,Badung,Student,domestik ,2,250000,216,Harga tiket pelajar sangat membantu.
+TK1052,2026-03-30,Sanur Village Festival,Denpasar,Reguler,WNA,6,50000,52,Pertunjukannya KEREN!!! wajib nonton lagi.
+TK1053,2026-04-05,Pesta Kesenian Bali,Denpasar,reguler,lokal,3,250000,64," antrean panjang, tapi tarian Legong memukau "
+TK1054,2026-05-25,Festival Layang-Layang,Denpasar,REGULER,domestik ,5,250000,51,Harga tiket pelajar sangat membantu.
+TK1055,2026-06-16,Festival Layang-Layang,Denpasar,Reguler,WNA,4,250000,131,Harga tiket pelajar sangat membantu.
+TK1056,2026-04-28,Pesta Kesenian Bali,Denpasar,Reguler,lokal,8,250000,235,Pertunjukannya KEREN!!! wajib nonton lagi.
+TK1057,2026-05-18,Sanur Village Festival,Denpasar,Student,Turis Asing,1,75000,209,"Tempat duduk penuh, panas sekali..."
+TK1058,2026-06-28,Pesta Kesenian Bali,Denpasar,reguler,WNA,5,75000,58,Harga tiket pelajar sangat membantu.
+TK1059,2026-04-23,Festival Layang-Layang,Denpasar,vip ,domestik ,1,250000,162," antrean panjang, tapi tarian Legong memukau "
+TK1060,21/08/2026,Ubud Writers Festival,Gianyar,Student,WNA,3,50000,227,Harga tiket pelajar sangat membantu.
+TK1061,2026-04-07,Pesta Kesenian Bali,Denpasar,Pelajar,lokal,6,50000,211," antrean panjang, tapi tarian Legong memukau "
+TK1062,2026-08-16,Ubud Writers Festival,Gianyar,Reguler,domestik ,2,50000,99,Pertunjukannya KEREN!!! wajib nonton lagi.
+TK1063,2026-08-05,Festival Layang-Layang,Denpasar,REGULER,Turis Asing,3,75000,161,Sound system kurang jelas :(
+TK1064,2026-08-20,Sanur Village Festival,Denpasar,Reguler,lokal,6,50000,113,"Tempat duduk penuh, panas sekali..."
+TK1065,2026-07-22,Festival Seni Badung,Badung,Student,WNA,6,50000,88,"Tempat duduk penuh, panas sekali..."
+TK1066,2026-06-04,Ubud Writers Festival,Gianyar,VIP,Mancanegara,6,250000,217,Pertunjukannya KEREN!!! wajib nonton lagi.
+TK1067,2026-06-18,Festival Layang-Layang,Denpasar,Student,domestik ,1,75000,143,Harga tiket pelajar sangat membantu.
+TK1068,2026-04-07,Festival Seni Badung,Badung,VIP,Mancanegara,3,250000,137,Pertunjukannya KEREN!!! wajib nonton lagi.
+TK1069,2026-05-02,Ubud Writers Festival,Gianyar,vip ,domestik ,6,50000,145,"Tempat duduk penuh, panas sekali..."
+TK1070,2026-05-23,Pesta Kesenian Bali,Denpasar,Reguler,domestik ,7,50000,86,Sound system kurang jelas :(
+TK1071,18/08/2026,Festival Layang-Layang,Denpasar,Student,WNA,2,250000,219,"Tempat duduk penuh, panas sekali..."
+TK1072,22/07/2026,Festival Layang-Layang,Denpasar,pelajar,Turis Asing,4,250000,161,Sound system kurang jelas :(
+TK1073,2026-06-10,Ubud Writers Festival,Gianyar,vip ,domestik ,7,50000,114,Harga tiket pelajar sangat membantu.
+TK1074,2026-06-16,Sanur Village Festival,Denpasar,reguler,Turis Asing,1,50000,161,Pertunjukannya KEREN!!! wajib nonton lagi.
+TK1075,2026-05-17,Festival Layang-Layang,Denpasar,VIP,WNA,8,75000,90,Harga tiket pelajar sangat membantu.
+TK1076,2026-05-15,Festival Seni Badung,Badung,VIP,Turis Asing,4,150000,139,Sound system kurang jelas :(
+TK1077,10/08/2026,Pesta Kesenian Bali,Denpasar,pelajar,Turis Asing,6,250000,191,Pertunjukannya KEREN!!! wajib nonton lagi.
+TK1078,01/03/2026,Sanur Village Festival,Denpasar,REGULER,Turis Asing,4,50000,206,Sound system kurang jelas :(
+TK1079,2026-04-27,Ubud Writers Festival,Gianyar,Pelajar,Turis Asing,4,50000,126," antrean panjang, tapi tarian Legong memukau "
+TK1080,13/05/2026,Ubud Writers Festival,Gianyar,pelajar,WNA,4,50000,184,Pertunjukannya KEREN!!! wajib nonton lagi.
+TK1081,2026-07-04,Pesta Kesenian Bali,Denpasar,reguler,Turis Asing,1,150000,139,"Tempat duduk penuh, panas sekali..."
+TK1082,2026-05-14,Sanur Village Festival,Denpasar,pelajar,WNA,8,150000,60,Harga tiket pelajar sangat membantu.
+TK1083,26/04/2026,Pesta Kesenian Bali,Denpasar,vip ,Turis Asing,7,150000,235,Sound system kurang jelas :(
+TK1084,2026-03-15,Festival Seni Badung,Badung,reguler,domestik ,8,50000,214," antrean panjang, tapi tarian Legong memukau "
+TK1085,17/04/2026,Sanur Village Festival,Denpasar,Reguler,Domestik,5,250000,176," antrean panjang, tapi tarian Legong memukau "
+TK1086,2026-03-20,Sanur Village Festival,Denpasar,Student,Domestik,8,250000,55,Harga tiket pelajar sangat membantu.
+TK1087,05/07/2026,Ubud Writers Festival,Gianyar,Student,Mancanegara,1,150000,176,Pertunjukannya KEREN!!! wajib nonton lagi.
+TK1088,17/05/2026,Festival Seni Badung,Badung,Reguler,lokal,3,250000,91,Sound system kurang jelas :(
+TK1089,11/04/2026,Sanur Village Festival,Denpasar,vip ,domestik ,5,250000,227," antrean panjang, tapi tarian Legong memukau "
+TK1090,2026-06-06,Festival Seni Badung,Badung,Reguler,domestik ,4,50000,62,Pertunjukannya KEREN!!! wajib nonton lagi.
+TK1091,28/05/2026,Festival Layang-Layang,Denpasar,Reguler,Mancanegara,1,250000,184,Sound system kurang jelas :(
+TK1092,25/05/2026,Festival Seni Badung,Badung,Reguler,domestik ,1,150000,121," antrean panjang, tapi tarian Legong memukau "
+TK1093,2026-06-13,Festival Seni Badung,Badung,Student,Mancanegara,4,150000,231,"Tempat duduk penuh, panas sekali..."
+TK1094,21/06/2026,Festival Layang-Layang,Denpasar,vip ,Mancanegara,7,50000,197,Harga tiket pelajar sangat membantu.
+TK1095,2026-04-04,Ubud Writers Festival,Gianyar,Student,lokal,5,75000,168," antrean panjang, tapi tarian Legong memukau "
+TK1096,2026-03-28,Festival Layang-Layang,Denpasar,pelajar,Mancanegara,3,75000,146,"Tempat duduk penuh, panas sekali..."
+TK1097,2026-07-10,Ubud Writers Festival,Gianyar,Pelajar,Domestik,7,50000,159,Harga tiket pelajar sangat membantu.
+TK1098,2026-08-23,Festival Seni Badung,Badung,Reguler,Mancanegara,8,75000,164,Sound system kurang jelas :(
+TK1099,07/06/2026,Ubud Writers Festival,Gianyar,VIP,domestik ,3,50000,100,Pertunjukannya KEREN!!! wajib nonton lagi.
+TK1100,2026-05-21,Pesta Kesenian Bali,Denpasar,vip ,domestik ,8,75000,149,Pertunjukannya KEREN!!! wajib nonton lagi.
+TK1101,2026-06-20,Pesta Kesenian Bali,Denpasar,vip ,Domestik,2,250000,90,"Tempat duduk penuh, panas sekali..."
+TK1102,2026-03-07,Sanur Village Festival,Denpasar,reguler,domestik ,5,150000,98,Sound system kurang jelas :(
+TK1103,06/05/2026,Festival Layang-Layang,Denpasar,Reguler,domestik ,3,75000,148,"Tempat duduk penuh, panas sekali..."
+TK1104,2026-05-04,Ubud Writers Festival,Gianyar,vip ,Domestik,6,150000,168,Sound system kurang jelas :(
+TK1105,2026-05-15,Festival Seni Badung,Badung,Reguler,Domestik,1,250000,56,Sound system kurang jelas :(
+TK1106,2026-07-12,Ubud Writers Festival,Gianyar,Student,Mancanegara,1,250000,236,"Tempat duduk penuh, panas sekali..."
+TK1107,2026-05-29,Sanur Village Festival,Denpasar,REGULER,WNA,8,75000,77,Sound system kurang jelas :(
+TK1108,02/08/2026,Ubud Writers Festival,Gianyar,Student,WNA,2,75000,152,Sound system kurang jelas :(
+TK1109,2026-05-24,Sanur Village Festival,Denpasar,VIP,Domestik,8,50000,183,"Tempat duduk penuh, panas sekali..."
+TK1110,07/03/2026,Pesta Kesenian Bali,Denpasar,VIP,lokal,6,250000,97," antrean panjang, tapi tarian Legong memukau "
+TK1111,2026-06-30,Festival Seni Badung,Badung,pelajar,Mancanegara,5,75000,177," antrean panjang, tapi tarian Legong memukau "
+TK1112,22/07/2026,Festival Seni Badung,Badung,Student,Mancanegara,6,75000,143,"Tempat duduk penuh, panas sekali..."
+TK1113,2026-06-12,Festival Layang-Layang,Denpasar,reguler,lokal,1,75000,50,"Tempat duduk penuh, panas sekali..."
+TK1114,16/08/2026,Sanur Village Festival,Denpasar,VIP,WNA,1,50000,214,"Tempat duduk penuh, panas sekali..."
+TK1115,2026-05-14,Festival Layang-Layang,Denpasar,Reguler,WNA,1,50000,76,"Tempat duduk penuh, panas sekali..."
+TK1116,2026-07-22,Sanur Village Festival,Denpasar,Pelajar,WNA,1,150000,68,Pertunjukannya KEREN!!! wajib nonton lagi.
+TK1117,2026-03-01,Festival Seni Badung,Badung,Pelajar,lokal,8,75000,165,"Tempat duduk penuh, panas sekali..."
+TK1118,2026-03-08,Pesta Kesenian Bali,Denpasar,reguler,lokal,4,75000,82,Pertunjukannya KEREN!!! wajib nonton lagi.
+TK1119,2026-07-21,Ubud Writers Festival,Gianyar,Student,Mancanegara,1,250000,124,"Tempat duduk penuh, panas sekali..."
+TK1120,2026-08-05,Sanur Village Festival,Denpasar,Student,Mancanegara,3,50000,51,Harga tiket pelajar sangat membantu.
+TK1121,2026-06-02,Festival Layang-Layang,Denpasar,Student,Mancanegara,2,75000,159,Sound system kurang jelas :(
+TK1122,2026-07-14,Festival Layang-Layang,Denpasar,pelajar,lokal,8,75000,215,Sound system kurang jelas :(
+TK1123,28/04/2026,Festival Layang-Layang,Denpasar,Pelajar,lokal,7,75000,70,Harga tiket pelajar sangat membantu.
+TK1124,2026-07-09,Festival Seni Badung,Badung,REGULER,lokal,1,50000,156,Harga tiket pelajar sangat membantu.
+TK1125,2026-05-29,Festival Seni Badung,Badung,Student,domestik ,3,250000,213,Sound system kurang jelas :(
+TK1126,2026-04-24,Festival Seni Badung,Badung,REGULER,Turis Asing,6,75000,86,Pertunjukannya KEREN!!! wajib nonton lagi.
+TK1127,17/03/2026,Ubud Writers Festival,Gianyar,vip ,domestik ,4,50000,95," antrean panjang, tapi tarian Legong memukau "
+TK1128,2026-04-01,Festival Layang-Layang,Denpasar,Pelajar,WNA,2,150000,134,Pertunjukannya KEREN!!! wajib nonton lagi.
+TK1129,2026-08-10,Festival Layang-Layang,Denpasar,pelajar,Turis Asing,4,150000,118,"Tempat duduk penuh, panas sekali..."
+TK1130,2026-05-19,Festival Layang-Layang,Denpasar,REGULER,Mancanegara,4,150000,61,"Tempat duduk penuh, panas sekali..."
+TK1131,2026-08-26,Festival Layang-Layang,Denpasar,VIP,WNA,6,250000,132,Pertunjukannya KEREN!!! wajib nonton lagi.
+TK1132,03/05/2026,Sanur Village Festival,Denpasar,VIP,Mancanegara,5,150000,223,Harga tiket pelajar sangat membantu.
+TK1133,2026-03-11,Sanur Village Festival,Denpasar,REGULER,Turis Asing,4,75000,160," antrean panjang, tapi tarian Legong memukau "
+TK1134,16/04/2026,Pesta Kesenian Bali,Denpasar,REGULER,WNA,5,75000,107,Sound system kurang jelas :(
+TK1135,2026-05-04,Pesta Kesenian Bali,Denpasar,Student,Domestik,7,150000,236,"Tempat duduk penuh, panas sekali..."
+TK1136,05/07/2026,Pesta Kesenian Bali,Denpasar,reguler,lokal,1,250000,62,Sound system kurang jelas :(
+TK1137,10/07/2026,Ubud Writers Festival,Gianyar,VIP,Turis Asing,4,150000,85,"Tempat duduk penuh, panas sekali..."
+TK1138,2026-07-11,Ubud Writers Festival,Gianyar,reguler,WNA,7,150000,237," antrean panjang, tapi tarian Legong memukau "
+TK1139,2026-04-26,Festival Seni Badung,Badung,Pelajar,lokal,3,50000,76," antrean panjang, tapi tarian Legong memukau "
+TK1140,2026-05-08,Ubud Writers Festival,Gianyar,pelajar,Turis Asing,7,75000,203,"Tempat duduk penuh, panas sekali..."
+TK1141,11/06/2026,Ubud Writers Festival,Gianyar,VIP,WNA,2,150000,73,"Tempat duduk penuh, panas sekali..."
+TK1142,18/06/2026,Pesta Kesenian Bali,Denpasar,Reguler,lokal,1,250000,88,Harga tiket pelajar sangat membantu.
+TK1143,14/05/2026,Pesta Kesenian Bali,Denpasar,Reguler,Domestik,7,250000,196,"Tempat duduk penuh, panas sekali..."
+TK1144,2026-04-04,Festival Layang-Layang,Denpasar,REGULER,Turis Asing,7,150000,172,Sound system kurang jelas :(
+TK1145,18/07/2026,Ubud Writers Festival,Gianyar,reguler,Turis Asing,2,250000,119,Harga tiket pelajar sangat membantu.
+TK1146,2026-06-02,Festival Layang-Layang,Denpasar,reguler,WNA,8,50000,97,Pertunjukannya KEREN!!! wajib nonton lagi.
+TK1147,20/08/2026,Pesta Kesenian Bali,Denpasar,vip ,WNA,5,150000,225,Sound system kurang jelas :(
+TK1148,2026-08-18,Festival Layang-Layang,Denpasar,vip ,lokal,1,75000,135,Harga tiket pelajar sangat membantu.
+TK1149,07/08/2026,Ubud Writers Festival,Gianyar,Pelajar,Turis Asing,5,75000,57," antrean panjang, tapi tarian Legong memukau "

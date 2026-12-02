@@ -1,0 +1,20 @@
+{
+  "pendapatan": {
+    "min": 50000,
+    "max": 2000000,
+    "mean": 545166.6667,
+    "std": 461120.0315
+  },
+  "durasi_menit": {
+    "min": 50,
+    "max": 237,
+    "mean": 140.9467,
+    "std": 57.921
+  },
+  "pendapatan_hanya_data_latih_80persen": {
+    "min": 50000,
+    "max": 2000000,
+    "mean": 545000.0,
+    "std": 457507.4045
+  }
+}
