@@ -10,7 +10,8 @@ Notebook ini mengubah data tiket event budaya Bali yang sudah bersih (*interim*)
  **Penulis:** _Kristian Putra Santosa_
  **NIM:** _2501010348_
 **KELAS:**E
-  **Prodi:**If-MDA
+**Prodi:**If-MDA
+
 ---
 
 ## Daftar Isi
