@@ -1,4 +1,3 @@
-[README (1).md](https://github.com/user-attachments/files/35743007/README.1.md)
 # Transformasi Data Event Budaya Bali
 
 Proyek praktikum **Pertemuan 9 — Transformasi Data** pada mata kuliah **BIFP-243 Akuisisi dan Manajemen Data**, Program Studi Informatika INSTIKI.
