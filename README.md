@@ -6,7 +6,7 @@ Nama : Kristian Putra Santosa
 
 Nim : 2501010348
 
-Notebook ini mengubah data tiket event budaya Bali yang sudah bersih (*interim*) menjadi data yang siap dianalisis (*processed*): menormalisasi kategori, mem-parsing tanggal, merapikan teks komentar, membuat fitur turunan, mengubah format wide ↔ long, dan melakukan scaling. Setiap keputusan transformasi didokumentasikan dalam berkas JSON agar dapat diulang.
+**Notebook ini mengubah data tiket event budaya Bali yang sudah bersih (*interim*) menjadi data yang siap dianalisis (*processed*): menormalisasi kategori, mem-parsing tanggal, merapikan teks komentar, membuat fitur turunan, mengubah format wide ↔ long, dan melakukan scaling. Setiap keputusan transformasi didokumentasikan dalam berkas JSON agar dapat diulang.**
 
 > **Catatan:** data yang dipakai adalah **data contoh fiktif** untuk keperluan praktikum dan tidak memuat data pribadi.
 
